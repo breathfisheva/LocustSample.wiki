@@ -10,7 +10,7 @@
 >4. Github project board (user stories & release plan):
     * https://github.com/Wiredcraft/omni/issues
 
-##TEST SCOPE
+## TEST SCOPE
 
 * support trigger tag & automatic message (Only for OA )
 * enr
