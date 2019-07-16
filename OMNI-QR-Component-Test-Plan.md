@@ -6,6 +6,7 @@
 * browser: chrome
 
 
+
 ## TIMELINE
 
 
@@ -15,9 +16,11 @@ QA on staging: July 17th NOON
 ## FUNCION
 
 ##### MAIN FLOW
+
 ![](https://www.dropbox.com/s/d8ra48psvcsj6wp/Untitled%20Diagram%20%281%29.jpg)
 
 ##### Data Fields
+
 Fields|Value&Limitation
 ---|:--:
 Type|MP ， OA|
@@ -26,4 +29,13 @@ Lastupdated|format
 Action | Tags & Message type & Message content& Message link type & After delay & Url
 
 
+##### Actions
+
+* create
+* Edit
+* delete
+* clone
+
+
+## TEST CASE (CHECKPOINTS)
 
