@@ -14,11 +14,11 @@
 
 > ## FUNCION
 
-##### MAIN FLOW
+### 1.MAIN FLOW
 
 ![](https://github.com/breathfisheva/images-library/blob/master/Untitled%20Diagram%20(1).jpg?raw=true)
 
-##### Data Fields
+### 2.Data Fields
 
 Fields|Value&Limitation
 ---|:--:
@@ -28,7 +28,7 @@ Lastupdated|format
 Action | Tags & Message type & Message content& Message link type & After delay & Url
 
 
-##### Actions
+### 3.Actions
 
 * create
 * Edit
