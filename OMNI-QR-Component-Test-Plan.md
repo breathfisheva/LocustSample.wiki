@@ -10,6 +10,7 @@
 
 
 Target release date: July 25th
+
 QA on staging: July 17th NOON
 
 ## FUNCION
