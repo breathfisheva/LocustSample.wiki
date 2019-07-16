@@ -1,4 +1,4 @@
-- REFERENCE:
+-REFERENCE:
 1. Design: 
     * https://www.figma.com/file/UvJyld2BG75rosbfyUTSOdZU/QRs?node-id=0%3A1
 2. User stories: 
