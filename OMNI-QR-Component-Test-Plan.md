@@ -45,11 +45,10 @@ Action | Tags & Message type & Message content& Message link type & After delay 
 
 > ## REFERENCE:
 
->* Design: https://www.figma.com/file/UvJyld2BG75rosbfyUTSOdZU/QRs?node-id=0%3A1
-> User stories: 
-    
-    >* https://github.com/Wiredcraft/omni/issues/30
-    >* https://github.com/Wiredcraft/omni/issues/31
-    >* https://github.com/Wiredcraft/omni/issues/32
-> Omni access: https://github.com/Wiredcraft/omni-devops/wiki/Omni-access
-> Github project board (user stories & release plan): https://github.com/Wiredcraft/omni/issues
+    > Design: https://www.figma.com/file/UvJyld2BG75rosbfyUTSOdZU/QRs?node-id=0%3A1
+    > User stories: 
+        >* https://github.com/Wiredcraft/omni/issues/30
+        >* https://github.com/Wiredcraft/omni/issues/31
+        >* https://github.com/Wiredcraft/omni/issues/32
+    > Omni access: https://github.com/Wiredcraft/omni-devops/wiki/Omni-access
+    > Github project board (user stories & release plan): https://github.com/Wiredcraft/omni/issues
