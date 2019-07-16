@@ -37,4 +37,4 @@ Action | Tags & Message type & Message content& Message link type & After delay 
 
 ## TEST CASE (CHECKPOINTS)
 
-[test case](https://www.dropbox.com/s/z87wn85t8biyira/OMNI%20QR.xmind?dl=0)
+[test case](https://github.com/breathfisheva/images-library/blob/master/OMNI%20QR.png?raw=true)
