@@ -1,4 +1,4 @@
-## TEST SCOPE
+> ## TEST SCOPE
 
 * support trigger tag & automatic message (Only for OA )
 * environment: staging 
@@ -40,7 +40,7 @@ Action | Tags & Message type & Message content& Message link type & After delay 
 ![test case](https://github.com/breathfisheva/images-library/blob/master/OMNI%20QR.png?raw=true)
 
 
-> REFERENCE:
+> REFERENCE:> 
 > Design: https://www.figma.com/file/UvJyld2BG75rosbfyUTSOdZU/QRs?node-id=0%3A1
 > User stories: 
     >* https://github.com/Wiredcraft/omni/issues/30
