@@ -23,11 +23,6 @@ Fields|Value&Limitation
 Type|MP ， OA|
 Name|Length , special character|
 Lastupdated|format
-Action | Tags : number
-Message type :
-Message content:  Length , special character
-Message link type:
-After delay: 
-Url:
+Action | Tags : number Message type : Message content:  Length , special character Message link type: After delay: Url:
 
 
