@@ -2,7 +2,6 @@
 
 * support trigger tag & automatic message (Only for OA )
 * environment: staging 
->  https://admin-demo-omni.wiredcraft.cn
 * browser: chrome
 
 
@@ -39,3 +38,4 @@ Action | Tags & Message type & Message content& Message link type & After delay 
 
 ## TEST CASE (CHECKPOINTS)
 
+[test case](https://www.dropbox.com/s/z87wn85t8biyira/OMNI%20QR.xmind?dl=0)
